@@ -1,0 +1,82 @@
+# ---------------------------------------------
+# .gitignore for ASP.NET Core / Visual Studio
+# ---------------------------------------------
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+[Ll]og/
+[Ll]ogs/
+publish/
+artifacts/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Visual Studio Code / Rider
+.vscode/
+.idea/
+*.sln.iml
+
+# Publish profiles (can contain deploy credentials)
+*.pubxml
+*.pubxml.user
+*.publishproj
+*.azurePubxml
+PublishScripts/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+
+# Secrets / local environment
+*.env
+.env*
+secrets.json
+appsettings.*.local.json
+
+# Local databases
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.sqlite
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# Misc
+*.log
+*.tmp
+*.bak
+*.cache

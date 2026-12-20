@@ -1,0 +1,43 @@
+@ProductApi_HostAddress = http://localhost:5097
+
+### Get all products
+GET {{ProductApi_HostAddress}}/api/products
+Accept: application/json
+
+###
+
+### Create a new product
+POST {{ProductApi_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Wireless Mouse",
+  "description": "Ergonomic Bluetooth mouse",
+  "price": 29.99,
+  "quantity": 50
+}
+
+###
+
+### Get product by ID
+GET {{ProductApi_HostAddress}}/api/products/1
+Accept: application/json
+
+###
+
+### Update product by ID
+PUT {{ProductApi_HostAddress}}/api/products/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Wireless Mouse Pro",
+  "description": "Updated ergonomic Bluetooth mouse",
+  "price": 39.99,
+  "quantity": 40
+}
+
+###
+
+### Delete product by ID
+DELETE {{ProductApi_HostAddress}}/api/products/1
